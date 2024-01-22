@@ -5,3 +5,5 @@ This guide deals with editing "ARGO-specific content." This includes information
 ## Using the `content-staging` branch
 
 All edits to content should be made on the `content-staging` branch. Before editing content, ensure that you have checked out the `content-staging` branch, either in GitHub online or in your cloned repository on a local machine.
+
+![Selecting the correct branch in GitHub online](https://github.com/bplmaps/argo-astro/assets/2424901/b58ce05e-7d33-48f4-98ce-09b1229cc27b)
