@@ -1,1 +1,1 @@
-* [Editing content](/content)
+* [Editing content](content)
